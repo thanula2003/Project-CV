@@ -1,16 +1,43 @@
-# React + Vite
+# AI-Assisted CV Generation System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered CV/resume builder built on the MERN stack. It guides users through a step-by-step form flow — personal info, education, experience, skills, and summary — with AI-assisted content suggestions at each stage, then exports a polished, ATS-friendly CV as a PDF.
 
-Currently, two official plugins are available:
+**Live app:** [atsfriendlycvbuilder.com](https://atsfriendlycvbuilder.com)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## License
 
-## React Compiler
+This project is closed-source and proprietary. The code is public for viewing only — no copying, modification, or reuse is permitted. See [`LICENSE`](./LICENSE) for full terms.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Overview
 
-## Expanding the ESLint configuration
+The builder walks users through each section of a CV one step at a time. At every stage, AI suggestions (OpenAI) help generate stronger summaries, skills, and experience descriptions, with sensible limits on how many AI requests a user can make per section. Finished CVs are rendered to PDF entirely client-side.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Access to download the finished CV is unlocked through a small one-time payment — PayHere for users in Sri Lanka, PayPal for international users — with the correct gateway chosen automatically based on the user's location.
+
+## Features
+
+- Guided, multi-step CV builder
+- AI-assisted suggestions for summaries, skills, and experience content
+- Client-side PDF export
+- Dual payment gateways (PayHere for LKR, PayPal for USD) with automatic routing
+- Basic SEO setup (per-page metadata, sitemap)
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React, Vite, React Router |
+| Backend | Node.js, Express, Mongoose |
+| Database | MongoDB |
+| AI | OpenAI, Google Gemini |
+| PDF Export | html2pdf.js, html2canvas |
+| Payments | PayHere (LKR), PayPal (USD) |
+| SEO | react-helmet-async |
+| Testing | Playwright |
+| Hosting | Hostinger |
+
+
+
+## Author
+
+**Thanula Rajapaksha**
